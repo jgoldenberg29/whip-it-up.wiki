@@ -1,1 +1,1 @@
-![Screenshot 2023-10-31 at 4 06 06 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/a46b3036-aac9-46f2-9a57-85b31d8aee63)
+<img width="908" alt="Screenshot 2023-11-15 at 5 11 20 PM" src="https://github.com/jgoldenberg29/whip-it-up/assets/129535504/9b51b99a-fc63-4dea-9bb0-279164486e7c">
