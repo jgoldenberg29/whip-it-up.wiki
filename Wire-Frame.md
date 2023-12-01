@@ -1,18 +1,18 @@
 # Landing Page
-![Screenshot 2023-10-30 at 11 30 24 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/110871f8-466d-4bb5-8854-5c89ac52e2dd)
+![landing-page](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/1aba75aa-d40a-4531-a691-8dc53d4e5092)
 # Sign up Modal
-![Screenshot 2023-10-31 at 11 24 07 AM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/9781961d-7f08-49eb-a0a2-3b2b4ff439f3)
+![signup-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/161e6340-f455-4036-9c48-691ca1a92c26)
 # Log in Modal
-![Screenshot 2023-10-31 at 11 24 26 AM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/4821e1f3-2ee7-4aec-a39f-0b03a167fcb2)
+![Log-in-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/a82f4e40-9ea0-4e25-8af5-12632c7735b2)
 # Recipe Modal
-![Screenshot 2023-10-30 at 11 30 50 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/f99742df-c083-4090-aa91-d0d25fd90f76)
+![recipe-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/8946d8fe-30a7-4cbd-8fb7-30716db1f1cd)
 # Profile Page - Shared Recipes
-![Screenshot 2023-10-30 at 11 30 39 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/5b0e9b16-9d1c-417f-94d8-8d5b585ee9d1)
+![profile-page-shared](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/4bf73c8a-5fae-4c75-860b-0ad2b83546b8)
 # Profile Page - Saved Recipes
-![Screenshot 2023-10-31 at 11 12 53 AM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/9793c6eb-9966-4f7f-b762-ebe890c6acd8)
+![profile-page-saved](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/6d971c47-f07e-4450-88c5-0900b1e5ae3e)
 # Share Recipe Form (create)
-![Screenshot 2023-10-30 at 11 30 56 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/459b9d46-7e90-49dd-8692-8d9306009af0)
+![share-recipe-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/465f4b1d-4275-4bd6-9b1c-0f3e4f5a49fb)
 # Edit Recipe Form
-![Screenshot 2023-10-30 at 11 31 05 PM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/e22e682d-484d-432c-80ef-4135c1f5349e)
+![edit-recipe-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/02ba43c5-f8e3-407b-a0d8-0fae625c8505)
 # Delete Recipe Modal
-![Screenshot 2023-10-31 at 11 14 39 AM](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/37ada855-f3f2-4309-a61c-c6f1a4e8c1a0)
+![delete-recipe-modal](https://github.com/jgoldenberg29/whip-it-up/assets/129535504/b968c3ca-6dc2-4658-b575-28802707988b)
